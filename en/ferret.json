@@ -109,6 +109,7 @@
                 "transcription_srt": "This makes a SubRip Text transcription file for everyone in the recording. SubRip Text (or SRT) is a widely supported format."
             },
             "normalize_audio": "Normalize audio",
+            "include_soundboard": "Include soundboard sounds",
             "runpod_warn": "We use {runpod} to handle processing transcriptions using {whisper}. You may be subject to their terms."
         },
         "ennuizel_modal": {
