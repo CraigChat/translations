@@ -99,6 +99,8 @@
         "upload_options": "Upload Options",
         "exclude_bots": "Exclude Bots",
         "exclude_bots_desc": "Excludes tracks from Discord bots from being in the download.",
+        "include_soundboard": "Include Soundboard Sounds",
+        "include_soundboard_desc": "Includes soundboard sounds played during the recording. Multi-track formats get a separate soundboard track for each user, and single-track mixes have the sounds mixed in.",
         "include_transcription": "Include Transcription",
         "include_transcription_desc": "Include a transcription along with the recording in the specified format for multi-track formats. If the transcription fails, the recording will still upload without it."
     },
