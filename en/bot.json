@@ -187,6 +187,7 @@
             "disconnected_from_error": "An error has disconnected me, reconnecting…",
             "vc_closed": "The voice connection was closed, disconnecting… ([why?](https://link.snaz.in/craigstopped))",
             "corrupt_data": "{user} has corrupt data! I will not be able to correctly process their audio!",
+            "no_activity": "Nothing yet…",
             "footer": "Is this panel stuck? Try running `/join` again for a new recording panel."
         },
         "e2ee_error": "Due to voice encryption issues, I could not properly hear anyone. Please switch this channel's voice region and restart the recording.",
@@ -230,7 +231,8 @@
         "header": "This voice call is {emoji} **end-to-end encrypted**, [Learn more here](https://support.discord.com/hc/en-us/articles/25968222946071-End-to-End-Encryption-for-Audio-and-Video).",
         "unknown_code": "Unknown (might be transitioning the call, try again later)",
         "footer": "A new code is generated when people join or leave this call.",
-        "view_verification_code": "View Verification Code"
+        "view_verification_code": "View Verification Code",
+        "view_details": "View Encryption Details"
     },
     "voicetest": {
         "not_found": "That voice test was not found or may have already ended.",
