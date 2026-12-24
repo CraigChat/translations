@@ -167,9 +167,13 @@
             "excluded": "Excluded",
             "complete": "Processing Complete",
             "complete_message": "Your audio files have been saved successfully!",
+            "complete_download_message": "Your download should start automatically. If it doesn't, use the save button below.",
             "complete_stats": "Completed in {time}, wrote {size}",
+            "packaging_desc": "Preparing ZIP file",
+            "save": "Save File",
             "error": "Processing Error",
-            "error_message": "An error occurred while processing your recording."
+            "error_message": "An error occurred while processing your recording.",
+            "error_no_space": "Your browser ran out of storage space for this recording. Try a smaller format, or exclude some tracks."
         }
     },
     "notification": {
